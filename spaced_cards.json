@@ -1,0 +1,33 @@
+[
+  {
+    "question": "What is the capital of Japan?",
+    "answer": "Tokyo",
+    "next_review": "2025-08-08 14:54:18.574471",
+    "interval": 1,
+    "repetition": 0,
+    "ef": 2.1799999999999997,
+    "due": "2025-08-09",
+    "last_reviewed": "2025-08-08"
+  },
+  {
+    "question": "What does RAM stand for?",
+    "answer": "Random Access Memory",
+    "next_review": "2025-08-08 14:54:18.574471",
+    "interval": 1
+  },
+  {
+    "question": "What is 9 x 7?",
+    "answer": "63",
+    "next_review": "2025-08-08 14:54:18.574471",
+    "interval": 1
+  },
+  {
+    "question": "What is the square root of 36?",
+    "answer": "6",
+    "repetition": 0,
+    "interval": 0,
+    "ef": 2.5,
+    "due": "2025-08-08",
+    "last_reviewed": null
+  }
+]
